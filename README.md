@@ -138,6 +138,15 @@ Linux/macOS 构建步骤见 `web/README.md`。
 
 ---
 
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/gun-mayhem" width="100%"></a>
+
+<sub>694 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
+
 ## 版权与许可
 
 - 原版 Gun Mayhem：Kevin Gu
